@@ -1,23 +1,59 @@
 public class OOPSBannerApp {
 
-    public static void printOOPS() {
+    // Inner class for O
+    static class O {
+        public static String[] getPattern() {
+            return new String[]{
+                " ***** ",
+                "*     *",
+                "*     *",
+                "*     *",
+                "*     *",
+                "*     *",
+                " ***** "
+            };
+        }
+    }
 
-        String[] lines = new String[7];
+    // Inner class for P
+    static class P {
+        public static String[] getPattern() {
+            return new String[]{
+                " ***** ",
+                "*     *",
+                "*     *",
+                " ***** ",
+                "*      ",
+                "*      ",
+                "*      "
+            };
+        }
+    }
 
-        lines[0] = "  *****    *****    *****    ***** ";
-        lines[1] = " *     *  *     *  *     *  *      ";
-        lines[2] = " *     *  *     *  *     *  *      ";
-        lines[3] = " *     *  *     *  *****     ***** ";
-        lines[4] = " *     *  *     *  *              *";
-        lines[5] = " *     *  *     *  *              *";
-        lines[6] = "  *****    *****   *        *****  ";
-
-        for(String line : lines) {
-            System.out.println(line);
+    // Inner class for S
+    static class S {
+        public static String[] getPattern() {
+            return new String[]{
+                " ***** ",
+                "*      ",
+                "*      ",
+                " ***** ",
+                "      *",
+                "      *",
+                " ***** "
+            };
         }
     }
 
     public static void main(String[] args) {
-        printOOPS();
+
+        String[] o1 = O.getPattern();
+        String[] o2 = O.getPattern();
+        String[] p  = P.getPattern();
+        String[] s  = S.getPattern();
+
+        for (int i = 0; i < 7; i++) {
+            System.out.println(o1[i] + "  " + o2[i] + "  " + p[i] + "  " + s[i]);
+        }
     }
 }
